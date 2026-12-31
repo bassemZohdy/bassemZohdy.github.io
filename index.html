@@ -230,7 +230,7 @@
     font-family: var(--serif);
     font-weight: 400;
     font-size: clamp(1.25rem, 3vw, 1.4rem);
-    margin: 0 0 0.75rem;
+    margin: 0 0 1.25rem;
   }
   .more { margin: 0; padding-left: 1.1rem; max-width: 40rem; }
   .more li + li { margin-top: 0.4rem; }
@@ -442,25 +442,46 @@
       <div class="group-body">
         <article class="item">
           <h3><a href="https://github.com/bassemZohdy/archteller">ArchTeller</a></h3>
-          <p>Plays an architecture as a step-by-step story in one offline HTML file, including FINOS CALM architecture files. Published on npm as <code>archteller</code>.</p>
+          <p>Turns a small JSON description of a diagram into one self-contained HTML file that plays the diagram step by step, with no network needed. It draws architectures moving from their current to their target state, C4 levels, FINOS CALM architecture files and their version history, process flows, state machines, sequence diagrams and more.</p>
+          <p>Published on npm as the <code>archteller</code> command-line tool, with plugins for Claude Code and OpenCode. MIT licence.</p>
         </article>
         <article class="item">
           <h3><a href="https://github.com/bassemZohdy/archtopia">Archtopia</a></h3>
-          <p>Architecture skills for AI assistants, with a reusable catalog of controls, patterns and standards in FINOS CALM. In development.</p>
+          <p>Combines arch-skills with a catalog of controls, patterns and standards in FINOS CALM 1.4, in one plugin for AI assistants. The skills are plain text, so using them needs no Python, Node or CALM tooling.</p>
+          <p>In development: the plan is final and the plugin's layout is in place, but it does no architecture work yet. MIT licence.</p>
         </article>
         <article class="item">
           <h3><a href="https://github.com/bassemZohdy/ambassador-agent">Ambassador Agent</a></h3>
-          <p>A documented design pattern for agentic integration platforms: one accountable agent at each boundary between a core system and external systems.</p>
+          <p>A design pattern for agentic integration platforms: one accountable agent at each boundary with an external system, and the only path across it. It answers who is responsible when an agent acts on a system you do not own.</p>
+          <p>The pattern sets out seven duties (contract, identity, policy, admission, journal, quarantine and fallback), and every task ends in one of four outcomes. It has a DOI on Zenodo and a small Python reference implementation. MIT licence.</p>
         </article>
         <h3 class="minor">Also on GitHub</h3>
-        <ul class="more">
-          <li><a href="https://github.com/bassemZohdy/arch-skills">arch-skills</a>: architecture skills that Archtopia will replace.</li>
-          <li><a href="https://github.com/bassemZohdy/eval-skills">eval-skills</a>: compares products or approaches with weighted scoring.</li>
-          <li><a href="https://github.com/bassemZohdy/todo-skills">todo-skills</a>: a backlog kept in TODO.md and CHANGELOG.md.</li>
-          <li><a href="https://github.com/bassemZohdy/delegate-skills">delegate-skills</a>: hands a task to a second AI assistant and checks the result.</li>
-          <li><a href="https://github.com/bassemZohdy/progress-bar-skills">progress-bar-skills</a>: shows rough progress bars for a project.</li>
-          <li><a href="https://github.com/bassemZohdy/open-workflow-agent">open-workflow-agent</a>: runs AI agents and Open Workflow workflows from config files.</li>
-        </ul>
+        <div class="item-grid">
+          <article class="item">
+            <h3><a href="https://github.com/bassemZohdy/arch-skills">arch-skills</a></h3>
+            <p>Thirty-six architecture skills for AI assistants behind three entry points: an orchestrator that interviews, creates or updates an architecture, an evaluation of the process and a review of the design. Installs in Claude Code and Codex. Archtopia will replace it.</p>
+          </article>
+          <article class="item">
+            <h3><a href="https://github.com/bassemZohdy/eval-skills">eval-skills</a></h3>
+            <p>Five skills in a chain for choosing between products, platforms, libraries or approaches: agree the requirements, set weighted criteria and gates, find candidates with sourced evidence, score them, and write the report with a recommendation.</p>
+          </article>
+          <article class="item">
+            <h3><a href="https://github.com/bassemZohdy/todo-skills">todo-skills</a></h3>
+            <p>Runs a software backlog inside the repository, with no tracker or database. <code>TODO.md</code> holds the task tree and <code>CHANGELOG.md</code> the finished work, each task gets its own git branch, and the tests decide when a task is done.</p>
+          </article>
+          <article class="item">
+            <h3><a href="https://github.com/bassemZohdy/delegate-skills">delegate-skills</a></h3>
+            <p>Hands a coding task to a second AI assistant running in the background, such as OpenCode, Codex CLI or Pi, in its own git worktree. It writes a handoff document, watches for stalls, and runs the checks before it reports back.</p>
+          </article>
+          <article class="item">
+            <h3><a href="https://github.com/bassemZohdy/progress-bar-skills">progress-bar-skills</a></h3>
+            <p>Shows how far a project is as up to three approximate bars: Plan, counted from <code>TODO.md</code> or a roadmap; Docs, how much of what the docs describe is built or planned; and an optional Vision estimate. Read-only by default.</p>
+          </article>
+          <article class="item">
+            <h3><a href="https://github.com/bassemZohdy/open-workflow-agent">open-workflow-agent</a></h3>
+            <p>Runs AI agents and Open Workflow 1.0.3 workflows from configuration, with no custom orchestration code, on Google ADK or LangGraph. It supports A2A 1.0.1, durable human approvals, sandboxed operations and scheduled workflows, and ships as container images.</p>
+          </article>
+        </div>
       </div>
     </div></div>
   </section>
@@ -500,13 +521,14 @@
     <div class="wrap"><div class="group-inner">
       <div class="group-head">
         <h2 id="contact">Contact</h2>
-        <p>Where to find me and my work.</p>
+        <p>Where to find me, my work and my résumé.</p>
       </div>
       <div class="group-body">
         <ul class="contact">
           <li><a href="https://www.linkedin.com/in/bassemzohdy/"><span class="name">LinkedIn</span><span class="what">Career history and messages</span></a></li>
           <li><a href="https://github.com/bassemZohdy"><span class="name">GitHub</span><span class="what">Source for every project here</span></a></li>
           <li><a href="https://www.youtube.com/@bzohdy"><span class="name">YouTube</span><span class="what">Videos</span></a></li>
+          <li><a href="/Bassem-Zohdy-CV.pdf" type="application/pdf"><span class="name">Résumé (PDF)</span><span class="what">December 2026, two pages</span></a></li>
         </ul>
       </div>
     </div></div>
