@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bassem Zohdy | Solution architect</title>
-<meta name="description" content="Senior software and solution architect with twenty-one years in software engineering, working on large enterprise platforms and building open-source skills for AI coding assistants.">
+<title>Bassem Zohdy | Senior software solution architect</title>
+<meta name="description" content="Senior software solution architect with twenty-one years in software engineering, designing enterprise solutions for government, telecom and financial clients across the UAE, Saudi Arabia and the wider Middle East.">
 <link rel="canonical" href="https://bassem.dev/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bassem Zohdy | Solution architect">
-<meta property="og:description" content="Twenty-one years in software engineering, working on large enterprise platforms and building open-source skills for AI coding assistants.">
+<meta property="og:title" content="Bassem Zohdy | Senior software solution architect">
+<meta property="og:description" content="Twenty-one years in software engineering, designing enterprise solutions for government, telecom and financial clients across the Middle East.">
 <meta property="og:url" content="https://bassem.dev/">
 <meta property="og:image" content="https://bassem.dev/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Bassem Zohdy, senior software and solution architect">
+<meta property="og:image:alt" content="Bassem Zohdy, senior software solution architect">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14246B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%2314246B'/%3E%3Cpath d='M9 7h8a5 5 0 0 1 2.6 9.3A5.2 5.2 0 0 1 18 26H9z M13 11v4h4a2 2 0 0 0 0-4z M13 19v3h5a1.5 1.5 0 0 0 0-3z' fill='%23FF6A4D' fill-rule='evenodd'/%3E%3C/svg%3E">
@@ -72,7 +72,7 @@
     text-decoration-skip-ink: none;
   }
   a:hover { text-decoration-color: var(--accent); text-decoration-thickness: 0.2em; }
-  a:focus-visible, button:focus-visible {
+  a:focus-visible {
     outline: 3px solid var(--ink);
     outline-offset: 3px;
     border-radius: var(--radius);
@@ -197,7 +197,7 @@
   }
   .nw { white-space: nowrap; }
 
-  /* Experience: four short items in two columns */
+  /* Experience: short items in two columns */
   .item-grid { display: grid; gap: 2.25rem 3rem; }
   .item-grid .item { margin: 0; }
   .item-grid .item h3 { font-size: clamp(1.35rem, 3vw, 1.5rem); margin-bottom: 0.4rem; }
@@ -206,42 +206,34 @@
     .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
-  /* The bold element: install commands */
-  .cmds {
-    background: var(--navy);
-    color: var(--pale);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    max-width: 44rem;
+  /* Career: dates in a narrow column, the role beside them */
+  .career { list-style: none; margin: 0; padding: 0; max-width: 44rem; }
+  .career li { padding-block: 1.25rem; }
+  .career li:first-child { padding-top: 0; }
+  .career li + li { border-top: 1px solid var(--rule); }
+  .career h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(1.25rem, 3vw, 1.4rem);
+    line-height: 1.25;
+    margin: 0 0 0.4rem;
   }
-  .cmd { display: flex; align-items: stretch; min-height: 3rem; }
-  .cmd + .cmd { border-top: 1px solid rgba(232, 238, 247, 0.22); }
-  .cmd code {
-    flex: 1;
-    min-width: 0;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-    font-family: var(--mono);
-    font-size: 0.8125rem;
-    line-height: 1.55;
-    padding: 0.85rem 1rem;
+  .career p { margin: 0; }
+  .career .when { color: var(--muted); font-size: 0.9375rem; margin-bottom: 0.25rem; }
+  @media (min-width: 40rem) {
+    .career li { display: grid; grid-template-columns: 10rem minmax(0, 1fr); column-gap: 1.5rem; }
+    .career .when { margin: 0.2rem 0 0; }
   }
-  .cmd button {
-    flex: none;
-    min-width: 7.5rem;
-    font: inherit;
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--pale);
-    background: transparent;
-    border: 0;
-    border-left: 1px solid rgba(232, 238, 247, 0.22);
-    cursor: pointer;
-    transition: background-color 120ms, color 120ms;
+
+  /* Short lists: other projects, education */
+  .minor {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(1.25rem, 3vw, 1.4rem);
+    margin: 0 0 0.75rem;
   }
-  .cmd button:hover, .cmd button:focus-visible { background: var(--accent); color: var(--navy); }
-  .cmd button:active { filter: brightness(0.92); }
-  .cmd button:focus-visible { outline-color: var(--accent); outline-offset: -3px; }
+  .more { margin: 0; padding-left: 1.1rem; max-width: 40rem; }
+  .more li + li { margin-top: 0.4rem; }
 
   /* Section navigation */
   .nav {
@@ -304,15 +296,6 @@
   @media (max-width: 40rem) {
     .actions .btn { width: 100%; }
   }
-  @media (max-width: 30rem) {
-    .cmd { flex-direction: column; }
-    .cmd button {
-      width: 100%;
-      min-height: 2.75rem;
-      border-left: 0;
-      border-top: 1px solid rgba(232, 238, 247, 0.22);
-    }
-  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; animation: none !important; }
@@ -327,11 +310,11 @@
     <h1>Bassem Zohdy</h1>
     <div class="hero-grid">
       <div>
-        <p class="lead">Senior software and solution architect. I work on the architecture of large enterprise platforms. I also build open-source skills that let AI coding assistants design, review and document software architecture.</p>
-        <p class="fact"><span class="nw">Twenty-one</span> years in software engineering: from Unix, through Java and Spring, to Docker and Kubernetes and, more recently, agentic AI platforms.</p>
+        <p class="lead">Senior software solution architect. I design secure, scalable enterprise solutions and take them from requirements to production.</p>
+        <p class="fact"><span class="nw">Twenty-one</span> years in software engineering for government, telecom and financial clients across the UAE, Saudi Arabia and the wider Middle East: from Unix, through Java and Spring, to Docker and Kubernetes and, most recently, agentic AI platforms.</p>
         <div class="actions">
           <a class="btn btn-solid" href="#experience">Read my experience</a>
-          <a class="btn btn-line" href="#design">See the open-source work</a>
+          <a class="btn btn-line" href="#career">See my career</a>
         </div>
       </div>
     </div>
@@ -342,8 +325,9 @@
   <div class="wrap">
     <ul>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#design">Skills</a></li>
-      <li><a href="#other">Projects</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#open-source">Open source</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -354,114 +338,160 @@
     <div class="wrap"><div class="group-inner">
       <div class="group-head">
         <h2 id="experience">Experience</h2>
-        <p>What I work on, newest focus first.</p>
+        <p>What I bring to a project.</p>
       </div>
       <div class="group-body">
         <div class="item-grid">
           <article class="item">
-            <h3>Agentic AI platforms</h3>
-            <p>I evaluate and design agent platforms: gateways, workflow engines, agent-to-agent protocols and agent identity. Caltech certificates in AI, machine learning and cloud.</p>
+            <h3>Solution architecture</h3>
+            <p>Requirements analysis, end-to-end solution design, trade-off evaluation and proofs of concept. I also review and validate architectures that other teams bring.</p>
           </article>
           <article class="item">
-            <h3>Enterprise architecture</h3>
-            <p>I work on API gateway strategy and microservices governance for large platforms that many teams build on.</p>
+            <h3>Application and integration</h3>
+            <p>Java and Spring Boot microservices, domain-driven design, REST APIs, event-driven integration, and ESB and iPaaS integration.</p>
           </article>
           <article class="item">
-            <h3>Regulated environments</h3>
-            <p>I design for data sovereignty and compliance from the start, so they aren't patched in later.</p>
+            <h3>Cloud and regulated environments</h3>
+            <p>AWS, Azure, OCI, Kubernetes and Red Hat OpenShift, built with Terraform and CloudFormation. I plan for security, disaster recovery and data residency from the start.</p>
+          </article>
+          <article class="item">
+            <h3>Delivery and leadership</h3>
+            <p>CI/CD and DevSecOps, Agile delivery and vendor selection. I have built and led engineering teams, including a software capability started from zero.</p>
           </article>
           <article class="item">
             <h3>Engineering foundation</h3>
-            <p>Hands-on background in Java and Spring Boot, running on Kubernetes and OpenShift. Certified Kubernetes administrator (CKA) and application developer (CKAD).</p>
+            <p>Hands-on with Java and Spring since the start of my career, running today on Kubernetes and OpenShift. Certified Kubernetes administrator (CKA) and application developer (CKAD).</p>
+          </article>
+          <article class="item">
+            <h3>Agentic AI, a recent addition</h3>
+            <p>More recently I have added LLM and agent integration to this work: AI gateways, agent-to-agent (A2A) integration and the Model Context Protocol (MCP).</p>
           </article>
         </div>
       </div>
     </div></div>
   </section>
 
-  <section class="group" aria-labelledby="design">
+  <section class="group" aria-labelledby="career">
     <div class="wrap"><div class="group-inner">
       <div class="group-head">
-        <h2 id="design">Architecture and decisions</h2>
-        <p>Open-source skills for AI coding assistants. Each installs in Claude Code with the commands shown.</p>
+        <h2 id="career">Career</h2>
+        <p>Where I have worked, newest first.</p>
       </div>
       <div class="group-body">
-        <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/arch-skills">arch-skills</a></h3>
-          <p>Interviews stakeholders, then creates, updates, reviews and evaluates an architecture, with bundled specialists for diagrams, docs and reverse-engineering. Start with <code>arch-orchestrator</code>.</p>
-          <div class="cmds">
-            <div class="cmd"><code>/plugin marketplace add bassemZohdy/arch-skills</code><button type="button" aria-label="Copy marketplace command for arch-skills">Copy command</button></div>
-            <div class="cmd"><code>/plugin install arch-skills <span class="nw">--marketplace</span> bassemZohdy/arch-skills</code><button type="button" aria-label="Copy install command for arch-skills">Copy command</button></div>
-          </div>
-        </article>
-
-        <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/eval-skills">eval-skills</a></h3>
-          <p>Compares products, platforms, libraries or approaches with weighted scoring, then writes the report. Start with <code>eval-orchestrator</code>.</p>
-          <div class="cmds">
-            <div class="cmd"><code>/plugin marketplace add bassemZohdy/eval-skills</code><button type="button" aria-label="Copy marketplace command for eval-skills">Copy command</button></div>
-            <div class="cmd"><code>/plugin install eval-skills <span class="nw">--marketplace</span> bassemZohdy/eval-skills</code><button type="button" aria-label="Copy install command for eval-skills">Copy command</button></div>
-          </div>
-        </article>
+        <ol class="career">
+          <li>
+            <p class="when">Mar 2026 to now</p>
+            <div>
+              <h3>Senior Software &amp; Solution Architect, Digital Dubai Authority</h3>
+              <p>Member of the software architecture team. I review and validate solution architectures from other departments and government entities, and maintain the architecture of a large-scale government super app on Red Hat OpenShift. I also evaluated an AI gateway and designed agent-to-agent integration, both before production.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">May 2021 to Mar 2026</p>
+            <div>
+              <h3>Senior Software Architect, HelpAG</h3>
+              <p>Architected and built the customer experience portal that 70+ customer companies in the UAE and Saudi Arabia use to follow their cybersecurity services. I set up HelpAG's software development capability from zero, led a team of seven to eight engineers, and ran a separate instance in Saudi Arabia on OCI for data residency.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Mar 2017 to May 2021</p>
+            <div>
+              <h3>Java Chief Architect and Product Chief Architect, CrossOver</h3>
+              <p>For Aurea, Optiva and Avolin: assessed acquired monolithic products for SaaS migration and moved some of them to Kubernetes, OpenShift and AWS. I automated CI/CD pipelines, worked on the move from ESB to iPaaS, and was product chief architect for Knova.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Jan 2016 to Mar 2017</p>
+            <div>
+              <h3>Senior Integration Professional, Nokia (Alcatel-Lucent)</h3>
+              <p>Integrated customer-experience solutions with operators' OSS and BSS systems for du, Etisalat, Telecom Egypt and PTCL.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">2015</p>
+            <div>
+              <h3>Software Architect and Technical Lead, Quantrobots</h3>
+              <p>Rebuilt a high-frequency trading engine and its back office as low-latency Spring Boot microservices, and cut full-day back-office analysis from about six minutes to under one.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Jul 2012 to Dec 2014</p>
+            <div>
+              <h3>Technical Consultant, Mobily, Riyadh</h3>
+              <p>Built the OAuth 2.0-secured REST APIs behind Mobily's main customer mobile app, working on site.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">2004 to 2012</p>
+            <div>
+              <h3>Earlier roles</h3>
+              <p>Technical leader at Malomatia in Qatar on a national government e-services platform, technical leader at SMC in Egypt on a mainframe-to-web migration, senior software engineer on e-government portals at ISOFT in the UAE, and software and quality engineer at EDS in Egypt.</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </div></div>
   </section>
 
-  <section class="group" aria-labelledby="ship">
+  <section class="group" aria-labelledby="open-source">
     <div class="wrap"><div class="group-inner">
       <div class="group-head">
-        <h2 id="ship">Planning and delivery</h2>
-        <p>Skills that keep a backlog, hand off tasks and show progress inside a project.</p>
+        <h2 id="open-source">Open source</h2>
+        <p>Architecture tools I build in my own time.</p>
       </div>
       <div class="group-body">
         <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/todo-skills">todo-skills</a></h3>
-          <p>Runs a backlog from TODO.md and CHANGELOG.md, with a git branch per task and no external tracker. Start with <code>/todo-init</code>.</p>
-          <div class="cmds">
-            <div class="cmd"><code>/plugin marketplace add bassemZohdy/todo-skills</code><button type="button" aria-label="Copy marketplace command for todo-skills">Copy command</button></div>
-            <div class="cmd"><code>/plugin install todo-skills@todo-skills</code><button type="button" aria-label="Copy install command for todo-skills">Copy command</button></div>
-          </div>
+          <h3><a href="https://github.com/bassemZohdy/archteller">ArchTeller</a></h3>
+          <p>Plays an architecture as a step-by-step story in one offline HTML file, including FINOS CALM architecture files. Published on npm as <code>archteller</code>.</p>
         </article>
-
         <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/delegate-skills">delegate-skills</a></h3>
-          <p>Hands a task to a second AI coding assistant running in the background, in its own copy of the code, then monitors and verifies the result. Try <code>delegate-to-any</code>.</p>
-          <div class="cmds">
-            <div class="cmd"><code>/plugin marketplace add bassemZohdy/delegate-skills</code><button type="button" aria-label="Copy marketplace command for delegate-skills">Copy command</button></div>
-          </div>
+          <h3><a href="https://github.com/bassemZohdy/archtopia">Archtopia</a></h3>
+          <p>Architecture skills for AI assistants, with a reusable catalog of controls, patterns and standards in FINOS CALM. In development.</p>
         </article>
-
         <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/progress-bar-skills">progress-bar-skills</a></h3>
-          <p>Shows approximate Plan, Docs and optional Vision progress bars for a project. Run <code>/progress</code>.</p>
-          <div class="cmds">
-            <div class="cmd"><code>/plugin marketplace add bassemZohdy/progress-bar-skills</code><button type="button" aria-label="Copy marketplace command for progress-bar-skills">Copy command</button></div>
-            <div class="cmd"><code>/plugin install progress-bar-skills <span class="nw">--marketplace</span> bassemZohdy/progress-bar-skills</code><button type="button" aria-label="Copy install command for progress-bar-skills">Copy command</button></div>
-          </div>
+          <h3><a href="https://github.com/bassemZohdy/ambassador-agent">Ambassador Agent</a></h3>
+          <p>A documented design pattern for agentic integration platforms: one accountable agent at each boundary between a core system and external systems.</p>
         </article>
+        <h3 class="minor">Also on GitHub</h3>
+        <ul class="more">
+          <li><a href="https://github.com/bassemZohdy/arch-skills">arch-skills</a>: architecture skills that Archtopia will replace.</li>
+          <li><a href="https://github.com/bassemZohdy/eval-skills">eval-skills</a>: compares products or approaches with weighted scoring.</li>
+          <li><a href="https://github.com/bassemZohdy/todo-skills">todo-skills</a>: a backlog kept in TODO.md and CHANGELOG.md.</li>
+          <li><a href="https://github.com/bassemZohdy/delegate-skills">delegate-skills</a>: hands a task to a second AI assistant and checks the result.</li>
+          <li><a href="https://github.com/bassemZohdy/progress-bar-skills">progress-bar-skills</a>: shows rough progress bars for a project.</li>
+          <li><a href="https://github.com/bassemZohdy/open-workflow-agent">open-workflow-agent</a>: runs AI agents and Open Workflow workflows from config files.</li>
+        </ul>
       </div>
     </div></div>
   </section>
 
-  <section class="group" aria-labelledby="other">
+  <section class="group" aria-labelledby="education">
     <div class="wrap"><div class="group-inner">
       <div class="group-head">
-        <h2 id="other">Other projects</h2>
-        <p>A diagram player, an agent runtime and a design pattern.</p>
+        <h2 id="education">Education</h2>
+        <p>Degrees, programs and certifications.</p>
       </div>
       <div class="group-body">
-        <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/arch-storyboard">arch-storyboard</a></h3>
-          <p>Plays architecture, process, state and sequence diagrams as step-by-step stories in one offline HTML file.</p>
-        </article>
-        <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/open-workflow-agent">open-workflow-agent</a></h3>
-          <p>Runs AI agents and Open Workflow 1.0.3 workflows from config files and Docker images, with no custom orchestration code.</p>
-        </article>
-        <article class="item">
-          <h3><a href="https://github.com/bassemZohdy/ambassador-agent">ambassador-agent</a></h3>
-          <p>A proposed pattern: one accountable agent at each boundary between a core system and external systems.</p>
-        </article>
+        <div class="item-grid">
+          <article class="item">
+            <h3>Education</h3>
+            <ul class="more">
+              <li>Post-graduate program in AI and machine learning, Caltech, 2025</li>
+              <li>Post-graduate program in cloud computing, Caltech, 2023</li>
+              <li>Post-graduate studies in VLSI and software engineering, ITI, 2004</li>
+              <li>B.Sc. in communication and electronic engineering, Tanta University, 2003</li>
+            </ul>
+          </article>
+          <article class="item">
+            <h3>Certifications</h3>
+            <ul class="more">
+              <li>Certified Kubernetes Administrator (CKA), 2022</li>
+              <li>Certified Kubernetes Application Developer (CKAD), 2022</li>
+              <li>Spring Professional, 2012</li>
+              <li>Enterprise Integration with Spring, 2014</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </div></div>
   </section>
@@ -489,52 +519,22 @@
   </div></div>
 </footer>
 
-<p class="sr" role="status" id="status"></p>
 <script>
   (function () {
-    var status = document.getElementById('status');
-    function fallbackCopy(text) {
-      var area = document.createElement('textarea');
-      area.value = text;
-      area.setAttribute('readonly', '');
-      area.style.position = 'fixed';
-      area.style.opacity = '0';
-      document.body.appendChild(area);
-      area.select();
-      try { document.execCommand('copy'); } catch (e) {}
-      document.body.removeChild(area);
-    }
     var links = document.querySelectorAll('.nav a');
-    if ('IntersectionObserver' in window && links.length) {
-      var map = { experience: 'experience', design: 'design', ship: 'design', other: 'other', contact: 'contact' };
-      var seen = {};
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { seen[e.target.getAttribute('aria-labelledby')] = e.isIntersecting; });
-        var current = null;
-        ['experience', 'design', 'ship', 'other', 'contact'].forEach(function (id) { if (seen[id] && !current) current = map[id]; });
-        links.forEach(function (a) {
-          if (current && a.getAttribute('href') === '#' + current) a.setAttribute('aria-current', 'true');
-          else a.removeAttribute('aria-current');
-        });
-      }, { rootMargin: '-45% 0px -50% 0px' });
-      document.querySelectorAll('main section[aria-labelledby]').forEach(function (sec) { io.observe(sec); });
-    }
-    document.querySelectorAll('.cmd button').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var text = btn.parentElement.querySelector('code').textContent;
-        var done = function () {
-          btn.textContent = 'Copied';
-          status.textContent = 'Command copied';
-          setTimeout(function () { btn.textContent = 'Copy command'; status.textContent = ''; }, 1800);
-        };
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
-        } else {
-          fallbackCopy(text);
-          done();
-        }
+    if (!('IntersectionObserver' in window) || !links.length) return;
+    var order = ['experience', 'career', 'open-source', 'education', 'contact'];
+    var seen = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { seen[e.target.getAttribute('aria-labelledby')] = e.isIntersecting; });
+      var current = null;
+      order.forEach(function (id) { if (seen[id] && !current) current = id; });
+      links.forEach(function (a) {
+        if (current && a.getAttribute('href') === '#' + current) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
       });
-    });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[aria-labelledby]').forEach(function (sec) { io.observe(sec); });
   })();
 </script>
 </body>
